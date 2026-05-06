@@ -1,0 +1,253 @@
+html,
+body {
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  background-color: #ececec;
+}
+
+a {
+  position: relative;
+  text-decoration: none;
+}
+
+a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background-color: currentColor;
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+}
+
+a:hover::after {
+  width: 100%;
+}
+
+/* Hiệu ứng underline cho các thẻ <a> nói chung */
+a {
+  position: relative;
+  text-decoration: none !important;
+  color: black !important;
+}
+
+a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background-color: currentColor;
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+}
+
+a:hover::after {
+  width: 100%;
+}
+
+/* GHI ĐÈ hiệu ứng cho các link nằm trong dropdown hoặc category menu */
+.dropdown a::after,
+.category-menu a::after {
+  content: none !important;
+}
+
+a.no-underline::after {
+  content: none !important;
+}
+
+
+
+:root {
+  /* Nền tổng thể */
+  --app-bg: #f1f2f6;
+  /* Màu chữ chính */
+  --app-text: #212529;
+
+  /* Màu chủ đạo (button, link) */
+  --app-primary: #3d5afe;
+  /* Nền đậm (header, footer) */
+  --app-dark: #1f1450;
+  /* Nhấn nhẹ, hover, border */
+  --app-highlight: #8c9eff;
+  /* Cảnh báo nhẹ */
+  --app-warn: #8c9eff;
+  /* CTA mạnh (Mua ngay, Giảm giá) */
+  --app-accent: #ff6f00;
+}
+
+/* Background utilities */
+.bg-app-primary { background-color: var(--app-primary) !important; color: #fff !important; }
+.bg-app-dark { background-color: var(--app-dark) !important; color: #fff !important; }
+.bg-app-accent { background-color: var(--app-accent) !important; color: #fff !important; }
+.bg-app-warn { background-color: var(--app-warn) !important; color: #212529 !important; }
+.bg-app-highlight { background-color: var(--app-highlight) !important; color: #212529 !important; }
+
+/* Text utilities */
+.text-app-primary { color: var(--app-primary) !important; }
+.text-app-dark { color: var(--app-dark) !important; }
+.text-app-accent { color: var(--app-accent) !important; }
+.text-app-warn { color: var(--app-warn) !important; }
+.text-app-highlight { color: var(--app-highlight) !important; }
+
+/* Border utilities */
+.border-app-primary { border-color: var(--app-primary) !important; }
+.border-app-accent { border-color: var(--app-accent) !important; }
+.border-app-warn { border-color: var(--app-warn) !important; }
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+:global(.nav-link) {
+  text-decoration: none;
+}
+
+/* Luôn hiện thanh cuộn ngang cho mọi table-container */
+.table-scroll-x {
+  width: 100%;
+  max-width: 90vw; /* Giới hạn chiều rộng tối đa */
+  overflow-x: auto !important;
+  background: #f8f9fa;
+}
+.table-scroll-x table {
+  background: #fff;
+}
+
+.wrapper,
+.body,
+.container-fluid {
+  width: 100% !important;
+}
+
+/* Thêm vào file App.css hoặc tương ứng */
+.custom-switch-lg .form-check-input {
+  width: 3rem !important;
+  height: 1.5rem;
+}
+.custom-switch-lg .form-check-input:checked {
+  background-color: #198754;
+}
+.custom-switch-lg .form-check-label {
+  font-size: 1.2rem;
+  margin-left: 0.75rem;
+}
+
+.table-scroll-x {
+  overflow-x: auto; /* Cho phép scroll ngang */
+}
+
+/* Sticky cột đầu tiên (checkbox chọn) */
+.table-scroll-x table th:first-child,
+.table-scroll-x table td:first-child {
+  position: sticky;
+  left: 0;
+  background: #fff; /* nền trắng để che nội dung trôi bên dưới */
+  z-index: 3;
+}
+
+/* Sticky cột cuối cùng (Thao tác) */
+.table-scroll-x table th:last-child,
+.table-scroll-x table td:last-child {
+  position: sticky;
+  right: 0;
+  background: #fff;
+  z-index: 2;
+}
+
+.table-scroll-x table th:last-child {
+  z-index: 4; /* header phải nổi hơn cell */
+}
+
+/* Gradient 1: xanh biển - tím */
+.bg-gradient-1 {
+  background: linear-gradient(135deg, #4facfe 0%, #8e44ad 100%);
+}
+
+/* Gradient 2: cam - hồng */
+.bg-gradient-2 {
+  background: linear-gradient(135deg, #ff9966 0%, #ff5e62 100%);
+}
+
+/* Gradient 3: xanh lá - vàng */
+.bg-gradient-3 {
+  background: linear-gradient(135deg, #56ab2f 0%, #a8e063 100%);
+}
+
+/* Gradient 4: xanh cyan - tím */
+.bg-gradient-4 {
+  background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);
+}
+
+/* Gradient 5: hồng pastel - xanh nhạt */
+.bg-gradient-5 {
+  background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+}
+
+/* Class chung để fill full */
+.bg-gradient {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+}
+
+/* Gradient chữ có hiệu ứng động */
+.text-gradient {
+  background: linear-gradient(270deg, #ff6ec4, #7873f5, #4facfe, #43e97b);
+  background-size: 800% 800%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 8s ease infinite;
+}
+
+/* Hiệu ứng di chuyển gradient */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.zoom-fade {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  transition: transform 0.4s ease;
+}
+
+.zoom-fade img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.zoom-fade::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(1800deg, transparent, rgba(0, 0, 0, 0.3));
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.zoom-fade:hover img {
+  transform: scale(1.12);
+}
+
+.zoom-fade:hover::after {
+  opacity: 1;
+}
